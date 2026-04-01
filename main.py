@@ -26,7 +26,7 @@ if 6<=hour<12:
     time_period = "Morning discount"
 elif 12 <= hour < 17:
     percents_off = 0
-    time_period = ("No discount")
+    time_period = "No discount"
 elif 17 <= hour < 22:
     percents_off = 5
     time_period = "Evening discount"
@@ -34,7 +34,7 @@ else:
     print("Closed")
     exit()
 
-discount = subtotal * (percents_off/subtotal)
+discount = subtotal * (percents_off/100)
 with_discount = subtotal - discount
 tip =  with_discount * 0.1
 total = tip + with_discount
